@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
-import { Phone, Menu, X, Compass, ChevronRight, MessageCircle } from 'lucide-react';
+import { Phone, Menu, X, ChevronRight, MessageCircle } from 'lucide-react';
 import { COMPANY_INFO } from '../../data/mockData';
+import { YahoLogo } from './YahoLogo';
 
 interface HeaderProps {
   activeTab: string;
@@ -64,8 +65,8 @@ export const Header: React.FC<HeaderProps> = ({ activeTab, setActiveTab, onOpenI
             onClick={() => handleNavClick('home')}
             className="flex items-center gap-2.5 sm:gap-3 cursor-pointer group select-none flex-shrink-0"
           >
-            <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-yaho-navy-900 text-yaho-gold-400 flex items-center justify-center shadow-md group-hover:bg-yaho-navy-800 transition-colors flex-shrink-0">
-              <Compass className="w-5 h-5 sm:w-6 sm:h-6 stroke-[2.2]" />
+            <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-[#F8ECE0] border border-[#183454]/15 flex items-center justify-center shadow-sm group-hover:bg-[#F3E2D1] transition-colors flex-shrink-0">
+              <YahoLogo className="w-8 h-8 sm:w-9 sm:h-9" />
             </div>
             <div className="flex flex-col justify-center">
               <div className="flex items-center gap-2">

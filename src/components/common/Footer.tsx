@@ -2,6 +2,7 @@ import React from 'react';
 import { ShieldCheck, Phone, MapPin, Mail, Clock, CheckCircle2 } from 'lucide-react';
 import { COMPANY_INFO } from '../../data/mockData';
 import { APP_VERSION, BUILD_TAG } from '../../version';
+import { YahoLogo } from './YahoLogo';
 
 export const Footer: React.FC = () => {
   return (
@@ -55,6 +56,9 @@ export const Footer: React.FC = () => {
           {/* 회사 브랜딩 & 소개 */}
           <div className="lg:col-span-6 space-y-4">
             <div className="flex items-center gap-3">
+              <div className="w-9 h-9 rounded-lg bg-slate-800 border border-[#F8ECE0]/20 flex items-center justify-center flex-shrink-0">
+                <YahoLogo variant="inverted" className="w-7 h-7" />
+              </div>
               <span className="text-2xl font-black text-white tracking-tight">야호트래블</span>
               <span className="text-xs font-bold text-yaho-gold-400 border border-yaho-gold-400/40 px-2 py-0.5 rounded">
                 국내외여행업 등록
